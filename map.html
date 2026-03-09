@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Map Explorer</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-control-geocoder@2.4.0/dist/Control.Geocoder.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.fullscreen@2.4.0/Control.FullScreen.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.locatecontrol@0.79.0/dist/L.Control.Locate.min.css" />
+    <link rel="stylesheet" href="map.css">
+</head>
+<body>
+    <div id="map"></div>
+
+    <!-- Centered Country Search Panel -->
+    <div id="search-container">
+        <div id="search-panel">
+            <input type="text" id="country-search" placeholder="Search for places..." autocomplete="off">
+            <div id="search-results"></div>
+        </div>
+    </div>
+
+    <!-- Animated Background Elements -->
+    <div class="floating-elements" style="display: none;">
+        <div class="floating-circle circle-1">🌍</div>
+        <div class="floating-circle circle-2">🗺️</div>
+        <div class="floating-circle circle-3">✈️</div>
+        <div class="floating-circle circle-4">🏛️</div>
+        <div class="floating-circle circle-5">🌆</div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-control-geocoder@2.4.0/dist/Control.Geocoder.js"></script>
+    <script src="https://unpkg.com/leaflet.fullscreen@2.4.0/Control.FullScreen.js"></script>
+    <script src="https://unpkg.com/leaflet.locatecontrol@0.79.0/dist/L.Control.Locate.min.js"></script>
+    <script src="map.js"></script>
+</body>
+</html>
